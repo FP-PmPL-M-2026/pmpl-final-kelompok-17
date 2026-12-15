@@ -1,4 +1,4 @@
-<img width="2000" height="1414" alt="Sistem Kuis (1)" src="https://github.com/user-attachments/assets/be07764b-256f-4e28-8e5e-e49a1b36e774" />
+<img width="2000" height="1414" alt="Sistem Kuis (2)" src="https://github.com/user-attachments/assets/636d34c7-b229-4717-8223-ae3046806ac0" />
 
 # Use Cases: Sistem Manajemen Kuis
 
@@ -137,7 +137,7 @@ Dokumen ini menjelaskan interaksi antara pengguna dan sistem dalam menjalankan f
 | **Aktor** | Admin |
 | **Kebutuhan** | FR1, FR2, FR3 |
 
-**Prasyarat:** Admin memiliki akses ke menu pengelolaan soal.
+**Prasyarat:** Admin telah berhasil login dan memiliki akses ke menu pengelolaan soal.
 
 **Langkah Utama:**
 
@@ -149,6 +149,7 @@ Dokumen ini menjelaskan interaksi antara pengguna dan sistem dalam menjalankan f
 6. Admin memasukkan data soal yang diperlukan.
 7. Sistem memvalidasi data yang dimasukkan.
 8. Sistem menyimpan perubahan pada data soal.
+9. Sistem menampilkan informasi bahwa perubahan berhasil disimpan.
 
 **Kesalahan Input:**
 
@@ -173,3 +174,31 @@ Dokumen ini menjelaskan interaksi antara pengguna dan sistem dalam menjalankan f
 2. Sistem menampilkan konfirmasi keluar.
 3. Pengguna mengonfirmasi pilihan keluar.
 4. Sistem menutup aplikasi.
+
+---
+
+## UC8: Login Admin
+
+| Keterangan | Detail |
+|---|---|
+| **Aktor** | Admin |
+| **Kebutuhan** | FR15, FR16 |
+
+**Prasyarat:** Admin memiliki username dan password yang telah ditentukan oleh pembuat aplikasi.
+
+**Langkah Utama:**
+
+1. Admin memilih menu **"Login Admin"**.
+2. Sistem meminta Admin memasukkan username dan password.
+3. Admin memasukkan username dan password.
+4. Sistem memvalidasi kredensial Admin.
+5. Sistem memeriksa kesesuaian username dan password.
+6. Jika kredensial benar, sistem memberikan akses kepada Admin.
+7. Sistem menampilkan menu pengelolaan Admin.
+
+**Kondisi Alternatif:**
+
+| Kondisi | Respons Sistem |
+|---|---|
+| Username atau password salah | Sistem menampilkan `"Username atau Password Salah"` dan meminta Admin mencoba login kembali. |
+| Username atau password kosong | Sistem menampilkan `"Username dan Password Tidak Boleh Kosong"` dan meminta Admin melengkapi data. |
