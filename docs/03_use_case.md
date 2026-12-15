@@ -1,4 +1,4 @@
-<img width="2000" height="1414" alt="Sistem Kuis (2)" src="https://github.com/user-attachments/assets/636d34c7-b229-4717-8223-ae3046806ac0" />
+<img width="2000" height="1414" alt="Sistem Kuis-2" src="https://github.com/user-attachments/assets/16a1d589-64b1-4ffa-9bde-1e8f3a4c998c" />
 
 # Use Cases: Sistem Manajemen Kuis
 
