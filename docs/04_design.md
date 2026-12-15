@@ -16,13 +16,18 @@
 | `save_result()` | Menyimpan hasil kuis ke dalam file JSON | FR10 |
 | `show_quiz_history()` | Menampilkan riwayat kuis yang telah disimpan | FR11 |
 | `show_leaderboard()` | Menampilkan daftar peringkat berdasarkan nilai tertinggi | FR12 |
-| `manage_questions()` | Menampilkan menu pengelolaan soal untuk Admin | FR3 |
+| `admin_login()` | Meminta Admin memasukkan username dan password | FR15 |
+| `validate_admin()` | Memvalidasi username dan password Admin | FR15 |
+| `admin_dashboard()` | Menampilkan menu khusus Admin setelah berhasil login | FR16 |
+| `admin_logout()` | Mengakhiri sesi Admin dan mengembalikan ke menu utama | FR16 |
+| `manage_questions()` | Menampilkan menu pengelolaan soal untuk Admin yang telah login | FR3, FR16 |
 | `add_question()` | Menambahkan soal baru ke dalam kumpulan soal | FR3 |
 | `edit_question()` | Mengubah soal yang sudah tersedia | FR3 |
 | `delete_question()` | Menghapus soal berdasarkan ID soal | FR3 |
 | `load_questions()` | Memuat data soal dari `questions.json` | FR1, FR2, FR3, NFR2 |
 | `save_questions()` | Menyimpan perubahan data soal ke `questions.json` | FR3, NFR2 |
 | `load_results()` | Memuat data hasil kuis dari `results.json` | FR11, FR12, NFR2 |
+| `load_admin()` | Memuat data akun Admin dari `admin.json` | FR15 |
 | `back_to_menu()` | Mengembalikan pengguna ke menu utama | FR14 |
 | `exit_application()` | Mengakhiri aplikasi | FR14 |
 
@@ -115,6 +120,23 @@ Jawaban pengguna selama kuis disimpan sementara dalam bentuk list of dictionary 
 ]
 ```
 
+### 4. Admin Data
+
+Data akun Admin disimpan dalam file `admin.json`. Data ini digunakan untuk memvalidasi username dan password ketika Admin melakukan login.
+
+**Example:**
+
+```json
+[
+  {
+    "username": "admin",
+    "password_hash": "hashed_password"
+  }
+]
+```
+
+Password disimpan dalam bentuk hash, bukan teks biasa. Nilai `hashed_password` di atas hanya contoh placeholder, bukan password yang dapat langsung digunakan.
+
 ## Project Structure
 
 Struktur folder proyek menggunakan pemisahan antara kode program, data, dan dokumentasi.
@@ -124,6 +146,8 @@ quiz-management-system/
 │
 ├── src/
 │   ├── main.py
+│   ├── auth.py
+│   ├── admin.py
 │   ├── quiz.py
 │   ├── questions.py
 │   ├── results.py
@@ -131,7 +155,8 @@ quiz-management-system/
 │
 ├── data/
 │   ├── questions.json
-│   └── results.json
+│   ├── results.json
+│   └── admin.json
 │
 ├── docs/
 │   ├── 01_plan.md
@@ -151,13 +176,14 @@ quiz-management-system/
 | Penyimpanan Data | JSON |
 | Pengelolaan Data | Python `json` module |
 | Pengelolaan Tanggal | Python `datetime` module |
+| Autentikasi Admin | Python `hashlib` module |
 
 ## Non-Functional Design
 
 | Kebutuhan | Implementasi |
 |---|---|
 | NFR1 – Performance | Menggunakan fungsi Python yang sederhana dan pemrosesan data lokal. |
-| NFR2 – Reliability | Menyimpan data soal dan hasil kuis ke file JSON agar tetap tersedia setelah aplikasi ditutup. |
+| NFR2 – Reliability | Menyimpan data soal, hasil kuis, dan akun Admin ke file JSON agar tetap tersedia setelah aplikasi ditutup. |
 | NFR3 – Usability | Menyediakan menu CLI dan instruksi yang mudah dipahami. |
 | NFR4 – Maintainability | Memisahkan program menjadi beberapa modul dan fungsi berdasarkan tanggung jawabnya. |
 | NFR5 – Portability | Menggunakan Python dan modul bawaan agar dapat dijalankan di Windows, Linux, dan macOS. |
