@@ -1,0 +1,42 @@
+[
+  {
+    "user_name": "test",
+    "category": "Informatika",
+    "total_questions": 5,
+    "correct_answers": 4,
+    "wrong_answers": 1,
+    "score": 80,
+    "id_result": 1,
+    "date": "2026-12-15 23:55:07"
+  },
+  {
+    "user_name": "ez",
+    "category": "Pengetahuan Umum",
+    "total_questions": 5,
+    "correct_answers": 5,
+    "wrong_answers": 0,
+    "score": 100,
+    "id_result": 2,
+    "date": "2026-12-16 00:03:47"
+  },
+  {
+    "user_name": "tes",
+    "category": "test kategori",
+    "total_questions": 1,
+    "correct_answers": 0,
+    "wrong_answers": 1,
+    "score": 0,
+    "id_result": 3,
+    "date": "2026-12-16 00:12:00"
+  },
+  {
+    "user_name": "1",
+    "category": "test kategori",
+    "total_questions": 1,
+    "correct_answers": 1,
+    "wrong_answers": 0,
+    "score": 100,
+    "id_result": 4,
+    "date": "2026-12-16 00:12:19"
+  }
+]

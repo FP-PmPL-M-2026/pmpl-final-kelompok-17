@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "category": "Matematika",
+    "question": "7 + 7 =",
+    "options": {
+      "A": "14",
+      "B": "16",
+      "C": "8",
+      "D": "13"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 2,
+    "category": "Matematika",
+    "question": "7 * 9 =",
+    "options": {
+      "A": "89",
+      "B": "63",
+      "C": "67",
+      "D": "53"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 3,
+    "category": "Matematika",
+    "question": "100 - 37 =",
+    "options": {
+      "A": "73",
+      "B": "67",
+      "C": "63",
+      "D": "57"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 4,
+    "category": "Matematika",
+    "question": "81 : 9 =",
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "9",
+      "D": "11"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 5,
+    "category": "Matematika",
+    "question": "Akar kuadrat dari 144 adalah",
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 6,
+    "category": "Pengetahuan Umum",
+    "question": "Planet terdekat dari Matahari adalah",
+    "options": {
+      "A": "Venus",
+      "B": "Bumi",
+      "C": "Merkurius",
+      "D": "Mars"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 7,
+    "category": "Pengetahuan Umum",
+    "question": "Samudra terluas di dunia adalah",
+    "options": {
+      "A": "Atlantik",
+      "B": "Hindia",
+      "C": "Arktik",
+      "D": "Pasifik"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": 8,
+    "category": "Pengetahuan Umum",
+    "question": "Pencipta lagu Indonesia Raya adalah",
+    "options": {
+      "A": "W.R. Supratman",
+      "B": "Ismail Marzuki",
+      "C": "Ki Hajar Dewantara",
+      "D": "Chairil Anwar"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 9,
+    "category": "Pengetahuan Umum",
+    "question": "Hewan tercepat di darat adalah",
+    "options": {
+      "A": "Singa",
+      "B": "Citah",
+      "C": "Kuda",
+      "D": "Rusa"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 10,
+    "category": "Pengetahuan Umum",
+    "question": "Ibu kota Jawa Timur adalah",
+    "options": {
+      "A": "Malang",
+      "B": "Surabaya",
+      "C": "Kediri",
+      "D": "Madiun"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 11,
+    "category": "Informatika",
+    "question": "Bahasa pemrograman buatan Guido van Rossum adalah",
+    "options": {
+      "A": "Java",
+      "B": "C++",
+      "C": "Python",
+      "D": "PHP"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 12,
+    "category": "Informatika",
+    "question": "Singkatan CPU adalah",
+    "options": {
+      "A": "Central Processing Unit",
+      "B": "Computer Power Unit",
+      "C": "Central Program Unit",
+      "D": "Core Process Utility"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 13,
+    "category": "Informatika",
+    "question": "Ekstensi file program Python adalah",
+    "options": {
+      "A": ".java",
+      "B": ".py",
+      "C": ".js",
+      "D": ".cpp"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 14,
+    "category": "Informatika",
+    "question": "Format data berpasangan key-value berekstensi .json adalah",
+    "options": {
+      "A": "JSON",
+      "B": "XML",
+      "C": "CSV",
+      "D": "YAML"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 15,
+    "category": "Informatika",
+    "question": "Sistem kontrol versi yang populer adalah",
+    "options": {
+      "A": "Git",
+      "B": "Excel",
+      "C": "Photoshop",
+      "D": "Figma"
+    },
+    "correct_answer": "A"
+  }
+]
