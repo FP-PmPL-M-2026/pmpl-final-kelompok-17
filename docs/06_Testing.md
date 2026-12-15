@@ -22,8 +22,8 @@ Pengujian dilakukan menggunakan metode **Black Box Testing** untuk memastikan se
 
 | Keterangan | Hasil |
 |---|---:|
-| Total Test Scenarios | 47 |
-| Passed | 47 |
+| Total Test Scenarios | 11 |
+| Passed | 11 |
 | Failed | 0 |
 | Success Rate | 100% |
 
